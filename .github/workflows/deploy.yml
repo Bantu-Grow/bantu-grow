@@ -81,6 +81,8 @@ jobs:
           cache-to: type=gha,mode=max
 
   deploy:
+    # Migration hold: legacy SSH/Compose path is not the target optimized stack.
+    if: ${{ false }}
     needs: build-and-push
     runs-on: ubuntu-latest
     steps:
